@@ -9,6 +9,8 @@
 | Eメール        |    Email    |     text     |NOT NULL|||
 | パスワード      |        Password |     varchar(30)     |NOT NULL||
 | ハイスコア         |          Highscore |      int      |NOT NULL|0|
+| 性別    |        gender |     varchar(16)     |NOT NULL||
+| 年齢         |     age |      int      |NOT NULL|23||
 
 
 # User Log
